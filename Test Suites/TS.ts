@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestSuiteEntity>
+   <description></description>
+   <name>TS</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>com.aiotests.plugin.AIOTestsPlugin</productName>
+      <properties>
+         <entry>
+            <key>aioTests.testsuite.projectKey</key>
+            <value>KAN-1</value>
+         </entry>
+         <entry>
+            <key>aioTests.testsuite.isNewCycle</key>
+            <value>false</value>
+         </entry>
+         <entry>
+            <key>aioTests.testsuite.cycleKey</key>
+            <value>KAN-CY-1</value>
+         </entry>
+         <entry>
+            <key>aioTests.testsuite.createNewRun</key>
+            <value>false</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <isRerun>false</isRerun>
+   <mailRecipient></mailRecipient>
+   <numberOfRerun>0</numberOfRerun>
+   <pageLoadTimeout>2</pageLoadTimeout>
+   <pageLoadTimeoutDefault>true</pageLoadTimeoutDefault>
+   <rerunFailedTestCasesOnly>false</rerunFailedTestCasesOnly>
+   <rerunImmediately>false</rerunImmediately>
+   <testSuiteGuid>89461631-fad3-44bf-a922-7d19631478a7</testSuiteGuid>
+   <testCaseLink>
+      <guid>063a56c6-60d2-4734-8200-074b48af5a3a</guid>
+      <isReuseDriver>false</isReuseDriver>
+      <isRun>true</isRun>
+      <testCaseId>Test Cases/Submit Order NMC/Submit Order NMC</testCaseId>
+      <usingDataBindingAtTestSuiteLevel>true</usingDataBindingAtTestSuiteLevel>
+   </testCaseLink>
+</TestSuiteEntity>
